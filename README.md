@@ -22,7 +22,7 @@ Sistema simple para una biblioteca escolar usando Programación Orientada a Obje
 
 ## Captura de pantalla del programa en ejecución
 
-### Ejemplo No.1 (Información de los libros registrados y modificación del estado del libro)
+### Ejemplo (Información de los libros registrados y modificación del estado del libro):
 
 ![Información de los libros registrados y modificación del estado del libro](./Informacion_de_los_libros.png)
 
