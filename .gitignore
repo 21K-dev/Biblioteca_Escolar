@@ -8,8 +8,6 @@ x64/
 Debug/
 Release/
 
-
-!.gitignore
 !*.cpp
 !*.md
 !*.png
